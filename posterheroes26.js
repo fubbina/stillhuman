@@ -4,17 +4,17 @@
 
 const testi = [
 
-    "Error 404.<br>Not everything has an answer.",
+    "Error 404.<br>Not everything has an answer.<br> Try again.",
 
-    "Error 404.<br>The answer does not exist.",
+    "Error 404.<br>The answer does not exist.<br> Try again.",
 
-    "Error 404.<br>Some questions remain open.",
+    "Error 404.<br>Some questions remain open.<br> Try again.",
 
-    "Error 404.<br>Searching is not always finding.",
+    "Error 404.<br>Searching is not always finding.<br> Try again.",
 
-    "Error 404.<br>Not everything can be decoded.",
+    "Error 404.<br>Not everything can be decoded.<br> Try again.",
 
-    "Error 404.<br>The system has no response."
+    "Error 404.<br>The system has no response.<br> Try again."
 
 ];
 
