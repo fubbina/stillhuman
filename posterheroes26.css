@@ -20,9 +20,10 @@ body{
 }
 
 .terminal{
-    text-align:center;
     width:90%;
     max-width:1200px;
+    padding-left:25px;
+    text-align:left;
 }
 
 /* CURSORE */
@@ -51,13 +52,16 @@ body{
 /* TESTO */
 
 #text{
-    font-size: clamp(24px,5vw,72px);
+    display:block;
+
+    font-size:clamp(24px,5vw,72px);
     font-weight:400;
     line-height:1.25;
     letter-spacing:-1px;
+    text-align:left;
 
     /* Gradiente rosso → bianco */
-    background: linear-gradient(
+    background:linear-gradient(
         180deg,
         #b30000 0%,
         #ff1a1a 45%,
@@ -78,6 +82,10 @@ body{
 /* MOBILE */
 
 @media(max-width:600px){
+
+    .terminal{
+        padding-left:25px;
+    }
 
     #cursor{
         width:12px;
